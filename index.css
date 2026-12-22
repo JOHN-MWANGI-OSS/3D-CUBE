@@ -135,7 +135,7 @@ h1 {
 
 .side {
   position: absolute;
-  border: 1px solid white;
+  /* border: 1px solid white; */
   width: 100%;
   aspect-ratio: 1;
 }
