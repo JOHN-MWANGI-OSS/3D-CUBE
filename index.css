@@ -23,6 +23,85 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-flow: column nowrap;
+}
+
+h1 {
+  text-decoration: underline;
+  font-weight: 900;
+  font-family: Arial, Helvetica, sans-serif;
+  animation: color 5s linear both alternate 0.2s infinite;
+}
+
+@keyframes color {
+  0% {
+    background: linear-gradient(
+      45deg,
+      rgb(26, 26, 213),
+      20%,
+      rgb(210, 56, 210)
+    );
+
+    background-clip: text;
+    -webkit-backgroujnd-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  25% {
+    background: linear-gradient(
+      45deg,
+      rgb(26, 26, 213),
+      40%,
+      rgb(210, 56, 210)
+    );
+
+    background-clip: text;
+    -webkit-backgroujnd-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  50% {
+    background: linear-gradient(
+      45deg,
+      rgb(26, 26, 213),
+      60%,
+      rgb(210, 56, 210)
+    );
+
+    background-clip: text;
+    -webkit-backgroujnd-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  75% {
+    background: linear-gradient(
+      45deg,
+      rgb(26, 26, 213),
+      80%,
+      rgb(210, 56, 210)
+    );
+
+    background-clip: text;
+    -webkit-backgroujnd-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  100% {
+    background: linear-gradient(
+      45deg,
+      rgb(26, 26, 213),
+      100%,
+      rgb(210, 56, 210)
+    );
+
+    background-clip: text;
+    -webkit-backgroujnd-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
 }
 
 .container {
@@ -52,7 +131,7 @@ body {
 
 .front {
   background: var(--front-color);
-  transform: translateZ(0.5em); 
+  transform: translateZ(0.5em);
 }
 
 .back {
@@ -62,25 +141,25 @@ body {
 }
 
 .left {
-    background: var(--left-color);
-    transform: rotateY(90deg) translateZ(0.5em);
-    /* transform: translateX(0.5em) rotateY(90deg); This works the same way */
+  background: var(--left-color);
+  transform: rotateY(90deg) translateZ(0.5em);
+  /* transform: translateX(0.5em) rotateY(90deg); This works the same way */
 }
 
 .right {
-    background: var(--right-colot);
-    /* transform: rotateY(-90deg) translateZ(0.5em); */
-    transform: translateX(-0.5em) rotateY(-90deg);/*produces the same effect*/
+  background: var(--right-colot);
+  /* transform: rotateY(-90deg) translateZ(0.5em); */
+  transform: translateX(-0.5em) rotateY(-90deg); /*produces the same effect*/
 }
 
 .top {
-    background: var(--top-color);
-    /* transform: rotateX(90deg) translateZ(0.5em); */
-    transform: translateY(-0.5em) rotateX(90deg);/*also produces the same effect*/
+  background: var(--top-color);
+  /* transform: rotateX(90deg) translateZ(0.5em); */
+  transform: translateY(-0.5em) rotateX(90deg); /*also produces the same effect*/
 }
 
 .bottom {
-    background: var(--bottom-color);
-    /* transform: rotateX(-90deg) translateZ(0.5em); */
-    transform: translateY(0.5em) rotateX(90deg);/*produces the same effect*/
+  background: var(--bottom-color);
+  /* transform: rotateX(-90deg) translateZ(0.5em); */
+  transform: translateY(0.5em) rotateX(90deg); /*produces the same effect*/
 }
