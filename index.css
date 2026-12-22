@@ -1,0 +1,87 @@
+/* reseting the styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* side colors properties */
+* {
+  --front-color: rgba(255, 0, 0, 0.415);
+  --back-color: rgba(0, 128, 0, 0.415);
+  --left-color: rgba(0, 0, 255, 0.415);
+  --right-colot: rgba(0, 255, 255, 0.415);
+  --top-color: rgba(255, 255, 0, 0.415);
+  --bottom-color: rgba(255, 0, 255, 0.415);
+}
+
+/* setting the height and width of the body to be full screen */
+body {
+  width: 100%;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  border: 2px solid white;
+  font-size: 200px;
+  width: 400px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 800px;
+  perspective-origin: top right;
+}
+
+.box {
+  position: relative;
+  width: 200px;
+  aspect-ratio: 1;
+  transform-style: preserve-3d;
+}
+
+.side {
+  position: absolute;
+  border: 1px solid white;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.front {
+  background: var(--front-color);
+  transform: translateZ(0.5em); 
+}
+
+.back {
+  background: var(--back-color);
+  transform: rotateX(180deg) translateZ(0.5em);
+  /* transform: translateZ(-0.5em); this also can be used to achieve the same effect */
+}
+
+.left {
+    background: var(--left-color);
+    transform: rotateY(90deg) translateZ(0.5em);
+    /* transform: translateX(0.5em) rotateY(90deg); This works the same way */
+}
+
+.right {
+    background: var(--right-colot);
+    /* transform: rotateY(-90deg) translateZ(0.5em); */
+    transform: translateX(-0.5em) rotateY(-90deg);/*produces the same effect*/
+}
+
+.top {
+    background: var(--top-color);
+    /* transform: rotateX(90deg) translateZ(0.5em); */
+    transform: translateY(-0.5em) rotateX(90deg);/*also produces the same effect*/
+}
+
+.bottom {
+    background: var(--bottom-color);
+    /* transform: rotateX(-90deg) translateZ(0.5em); */
+    transform: translateY(0.5em) rotateX(90deg);/*produces the same effect*/
+}
