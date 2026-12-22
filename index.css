@@ -26,7 +26,6 @@ body {
 }
 
 .container {
-  border: 2px solid white;
   font-size: 200px;
   width: 400px;
   aspect-ratio: 1;
@@ -39,7 +38,7 @@ body {
 
 .box {
   position: relative;
-  width: 200px;
+  width: 1em;
   aspect-ratio: 1;
   transform-style: preserve-3d;
 }
