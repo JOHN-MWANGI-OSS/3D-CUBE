@@ -156,3 +156,39 @@ h1 {
   background-clip: text;
   -webkit-background-clip: text;
 }
+
+/* social icons */
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 1rem 0 0 0;
+  font-size: 2rem;
+}
+
+.whatsapp {
+  color: green;
+  cursor: pointer;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+}
+
+.github {
+  color: #000;
+  cursor: pointer;
+}
+
+.github:hover {
+  transform: scale(1.1);
+}
+
+.linkedIn {
+  color: rgb(23, 23, 194);
+  cursor: pointer;
+}
+
+.linkedIn:hover {
+  transform: scale(1.1);
+}
